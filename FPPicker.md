@@ -3,6 +3,7 @@ import flash.geom.Rectangle;
 import ru.flashpress.nui.events.FPPickerEvent;
 import ru.flashpress.nui.view.system.FPWindowView;
 import ru.flashpress.nui.FPNativeUI;
+import ru.flashpress.nui.view.control.FPPicker;
 
 FPNativeUI.init();
 //
