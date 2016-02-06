@@ -1,3 +1,4 @@
+```ActionScript
 import ru.flashpress.nui.view.control.FPButton;
 import ru.flashpress.nui.constants.FPControlState;
 import ru.flashpress.nui.events.FPControlEvent;
@@ -24,3 +25,5 @@ function downHandler(event:FPControlEvent):void
 		button.stage.y = 0;
 	}
 }
+
+```
