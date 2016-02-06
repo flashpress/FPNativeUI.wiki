@@ -1,3 +1,4 @@
+```ActionScript
 import ru.flashpress.nui.view.control.FPPageControl;
 import ru.flashpress.nui.FPNativeUI;
 import ru.flashpress.nui.events.FPPageControlEvent;
@@ -19,3 +20,4 @@ function valueChangeHandler(event:FPPageControlEvent):void
 {
 	trace(event.page, pageControl.currentPage);
 }
+```
