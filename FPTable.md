@@ -7,7 +7,7 @@ import flash.geom.Rectangle;
 
 FPNativeUI.init();
 //
-var bounds:Rectangle = new Rectangle(0, 200, Capabilities.screenResolutionX, 400);
+var bounds:Rectangle = new Rectangle(0, Capabilities.screenResolutionY-200, Capabilities.screenResolutionX, 200);
 //
 var table:FPTable = new FPTable();
 table.frame = bounds;
