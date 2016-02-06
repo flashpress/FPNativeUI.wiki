@@ -8,9 +8,9 @@ import ru.flashpress.nui.view.control.FPPicker;
 FPNativeUI.init();
 //
 var w:int = Capabilities.screenResolutionX;
+var h:int = Capabilities.screenResolutionY;
 //
-var bounds:Rectangle = new Rectangle(0, 100, w, 400);
-FPWindowView.window.screen.boundsFlashToNative(bounds);
+var bounds:Rectangle = new Rectangle(0, h-400, w, 400);
 //
 var picker:FPPicker = new FPPicker();
 picker.frame = bounds;
@@ -18,8 +18,8 @@ picker.frame = bounds;
 picker.stage.addChild(picker);
 picker.addEventListener(FPPickerEvent.SELECTED, valueChangeHandler);
 //
-var components:int = 3;
-var rows:int = 2;
+var components:int = 5;
+var rows:int = 10;
 var dataSources:Array = [];
 for (var i:int=0; i<components; i++) {
 	dataSources[i] = [];
