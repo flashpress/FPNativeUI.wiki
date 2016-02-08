@@ -1,2 +1,2 @@
 ## Menu
-* [Gesture-example][Gesture-example]
+* [Gesture-example](Gesture-example)
