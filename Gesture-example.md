@@ -32,6 +32,7 @@ function gestureActivatedHandler(event:FPGestureEvent):void
     trace(' gesture:', gesture);
     trace(' state:', event.state);
     trace(' numberOfTouches:', event.numberOfTouches);
+    trace(' location(x, y):', gesture.touch.getLocation());
     //
     switch (gesture.type) {
         case FPGestureTypes.TAP:
