@@ -21,5 +21,7 @@ function gestureActivatedHandler(event:FPGestureEvent):void
     trace(' numberOfTouches:', event.numberOfTouches);
     trace(' touch:', gesture.touch);
     trace(' force value:', gesture.touch.force);
+    trace(' global position(x, y):', gesture.touch.getLocation());
+    //trace(' local position(x, y) in other FPView object:', gesture.touch.getLocation(otherView));
 }
 ```
